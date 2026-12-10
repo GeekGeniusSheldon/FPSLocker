@@ -242,7 +242,7 @@ public:
 	size_t base_height = 134;
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_AdvancedSettings));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_AdvancedSettings));
 
 		auto list = new tsl::elm::List();
 
