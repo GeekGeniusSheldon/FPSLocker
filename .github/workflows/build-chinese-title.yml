@@ -27,7 +27,7 @@ jobs:
 
       - name: Build FPSLocker.ovl
         run: |
-          set -euo pipefail
+          set -eu
           make -j"$(nproc)"
           test -s FPSLocker.ovl
           mkdir -p dist
