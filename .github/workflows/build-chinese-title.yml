@@ -1,0 +1,43 @@
+name: Build FPSLocker (Chinese title)
+
+on:
+  push:
+    branches:
+      - main
+      - feat/chinese-overlay-title
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Nintendo Switch overlay
+    runs-on: ubuntu-latest
+    container:
+      image: devkitpro/devkita64:20260219
+    env:
+      DEVKITPRO: /opt/devkitpro
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build FPSLocker.ovl
+        run: |
+          set -euo pipefail
+          make -j"$(nproc)"
+          test -s FPSLocker.ovl
+          mkdir -p dist
+          cp FPSLocker.ovl "dist/FPSLocker_帧率锁定.ovl"
+          ls -lh "dist/FPSLocker_帧率锁定.ovl"
+
+      - name: Upload compiled OVL
+        uses: actions/upload-artifact@v4
+        with:
+          name: FPSLocker-Chinese-Title
+          path: dist/FPSLocker_帧率锁定.ovl
+          if-no-files-found: error
+          retention-days: 30
