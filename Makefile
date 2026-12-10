@@ -37,10 +37,10 @@ include $(DEVKITPRO)/libnx/switch_rules
 #   of a homebrew executable (.nro). This is intended to be used for sysmodules.
 #   NACP building is skipped as well.
 #---------------------------------------------------------------------------------
-APP_TITLE	:=	FPSLocker
+APP_TITLE	:=	帧率锁定
 APP_VERSION	:=	3.5.1
 
-TARGET		:=	FPSLocker
+TARGET		:=	帧率锁定
 BUILD		:=	build
 SOURCES		:=	source source/c4 source/c4/yml source/asmjit/arm source/asmjit/core
 DATA		:=	data
