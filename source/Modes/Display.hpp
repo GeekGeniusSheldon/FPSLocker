@@ -18,7 +18,7 @@ public:
 	}
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_FrameskipTester));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_FrameskipTester));
 
 		auto list = new tsl::elm::List();
 
@@ -94,7 +94,7 @@ public:
 	}
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DisplayUnderclockWizard));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DisplayUnderclockWizard));
 
 		auto list = new tsl::elm::List();
 
@@ -273,7 +273,7 @@ public:
 	}
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DisplayOverclockWizard));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DisplayOverclockWizard));
 
 		auto list = new tsl::elm::List();
 
@@ -444,7 +444,7 @@ public:
     virtual tsl::elm::Element* createUI() override {
 		char string_temp[128];
 		snprintf(string_temp, sizeof(string_temp), getStringID(Lang::Id_DockedDisplayManualSettings), height);
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", string_temp);
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", string_temp);
 
 		auto list = new tsl::elm::List();
 
@@ -524,7 +524,7 @@ public:
 	}
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DockedDisplayAdditionalSettings));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DockedDisplayAdditionalSettings));
 
 		auto list = new tsl::elm::List();
 
@@ -642,7 +642,7 @@ public:
 	size_t base_height = 128;
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DockedDisplaySettings));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DockedDisplaySettings));
 
 		auto list = new tsl::elm::List();
 
@@ -783,7 +783,7 @@ public:
 	virtual tsl::elm::Element* createUI() override {
 		// A OverlayFrame is the base element every overlay consists of. This will draw the default Title and Subtitle.
 		// If you need more information in the header or want to change it's look, use a HeaderOverlayFrame.
-		auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_ChangeRefreshRate));
+		auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_ChangeRefreshRate));
 
 		// A list that can contain sub elements and handles scrolling
 		auto list = new tsl::elm::List();
@@ -873,7 +873,7 @@ public:
 	size_t base_height = 128;
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DisplaySettings));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DisplaySettings));
 
 		auto list = new tsl::elm::List();
 
@@ -1108,7 +1108,7 @@ public:
 	size_t base_height = 128;
 
     virtual tsl::elm::Element* createUI() override {
-        auto frame = new tsl::elm::OverlayFrame("FPSLocker", getStringID(Lang::Id_DisplaySettingsWarning));
+        auto frame = new tsl::elm::OverlayFrame("帧率锁定", getStringID(Lang::Id_DisplaySettingsWarning));
 
 		auto list = new tsl::elm::List();
 
