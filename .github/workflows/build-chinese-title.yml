@@ -25,13 +25,13 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Build FPSLocker.ovl
+      - name: Build 帧率锁定.ovl
         run: |
           set -eu
           make -j"$(nproc)"
-          test -s FPSLocker.ovl
+          test -s 帧率锁定.ovl
           mkdir -p dist
-          cp FPSLocker.ovl "dist/FPSLocker_帧率锁定.ovl"
+          cp 帧率锁定.ovl "dist/FPSLocker_帧率锁定.ovl"
           ls -lh "dist/FPSLocker_帧率锁定.ovl"
 
       - name: Upload compiled OVL
