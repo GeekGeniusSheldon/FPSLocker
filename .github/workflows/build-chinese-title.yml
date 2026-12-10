@@ -31,13 +31,13 @@ jobs:
           make -j"$(nproc)"
           test -s 帧率锁定.ovl
           mkdir -p dist
-          cp 帧率锁定.ovl "dist/FPSLocker_帧率锁定.ovl"
-          ls -lh "dist/FPSLocker_帧率锁定.ovl"
+          cp 帧率锁定.ovl "dist/帧率锁定.ovl"
+          ls -lh "dist/帧率锁定.ovl"
 
       - name: Upload compiled OVL
         uses: actions/upload-artifact@v4
         with:
           name: FPSLocker-Chinese-Title
-          path: dist/FPSLocker_帧率锁定.ovl
+          path: dist/帧率锁定.ovl
           if-no-files-found: error
           retention-days: 30
